@@ -29,6 +29,7 @@
     "tailwindcss-animate": "^1.0.7"
   },
   "exports": {
+    ".": "./src/index.ts",
     "./globals.css": "./src/globals.css",
     "./postcss.config": "./postcss.config.mjs",
     "./tailwind.config": "./tailwind.config.ts",
